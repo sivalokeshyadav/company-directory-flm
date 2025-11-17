@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "TechNova Solutions",
+    "location": "Bengaluru, India",
+    "industry": "Information Technology",
+    "size": "201-500",
+    "website": "https://technova.example.com"
+  },
+  {
+    "id": 2,
+    "name": "GreenLeaf Industries",
+    "location": "Hyderabad, India",
+    "industry": "Manufacturing",
+    "size": "51-200",
+    "website": "https://greenleaf.example.com"
+  },
+  {
+    "id": 3,
+    "name": "HealthFirst Care",
+    "location": "Mumbai, India",
+    "industry": "Healthcare",
+    "size": "501-1000",
+    "website": "https://healthfirst.example.com"
+  },
+  {
+    "id": 4,
+    "name": "FinEdge Capital",
+    "location": "Delhi, India",
+    "industry": "Finance",
+    "size": "11-50",
+    "website": "https://finedge.example.com"
+  },
+  {
+    "id": 5,
+    "name": "CloudBridge Systems",
+    "location": "Bengaluru, India",
+    "industry": "Information Technology",
+    "size": "51-200",
+    "website": "https://cloudbridge.example.com"
+  },
+  {
+    "id": 6,
+    "name": "EduSmart Labs",
+    "location": "Pune, India",
+    "industry": "Education",
+    "size": "1-10",
+    "website": "https://edusmart.example.com"
+  },
+  {
+    "id": 7,
+    "name": "UrbanNest Realty",
+    "location": "Chennai, India",
+    "industry": "Real Estate",
+    "size": "51-200",
+    "website": "https://urbannest.example.com"
+  },
+  {
+    "id": 8,
+    "name": "Oceanic Logistics",
+    "location": "Kolkata, India",
+    "industry": "Logistics",
+    "size": "201-500",
+    "website": "https://oceaniclogistics.example.com"
+  },
+  {
+    "id": 9,
+    "name": "BrightPixel Media",
+    "location": "Bengaluru, India",
+    "industry": "Marketing",
+    "size": "11-50",
+    "website": "https://brightpixel.example.com"
+  },
+  {
+    "id": 10,
+    "name": "AgriCore Farms",
+    "location": "Coimbatore, India",
+    "industry": "Agriculture",
+    "size": "51-200",
+    "website": "https://agricore.example.com"
+  },
+  {
+    "id": 11,
+    "name": "InnoTech Labs",
+    "location": "Ahmedabad, India",
+    "industry": "Information Technology",
+    "size": "11-50",
+    "website": "https://innotech.example.com"
+  },
+  {
+    "id": 12,
+    "name": "EcoBuild Construction",
+    "location": "Jaipur, India",
+    "industry": "Construction",
+    "size": "51-200",
+    "website": "https://ecobuild.example.com"
+  },
+  {
+    "id": 13,
+    "name": "MediCare Plus",
+    "location": "Chandigarh, India",
+    "industry": "Healthcare",
+    "size": "201-500",
+    "website": "https://medicareplus.example.com"
+  },
+  {
+    "id": 14,
+    "name": "WealthWise Advisors",
+    "location": "Surat, India",
+    "industry": "Finance",
+    "size": "1-10",
+    "website": "https://wealthwise.example.com"
+  },
+  {
+    "id": 15,
+    "name": "DataFlow Analytics",
+    "location": "Noida, India",
+    "industry": "Information Technology",
+    "size": "51-200",
+    "website": "https://dataflow.example.com"
+  },
+  {
+    "id": 16,
+    "name": "LearnHub Academy",
+    "location": "Indore, India",
+    "industry": "Education",
+    "size": "11-50",
+    "website": "https://learnhub.example.com"
+  },
+  {
+    "id": 17,
+    "name": "PrimeProperties Ltd",
+    "location": "Lucknow, India",
+    "industry": "Real Estate",
+    "size": "201-500",
+    "website": "https://primeproperties.example.com"
+  },
+  {
+    "id": 18,
+    "name": "SwiftShip Logistics",
+    "location": "Nagpur, India",
+    "industry": "Logistics",
+    "size": "51-200",
+    "website": "https://swiftship.example.com"
+  },
+  {
+    "id": 19,
+    "name": "VividAds Agency",
+    "location": "Bhopal, India",
+    "industry": "Marketing",
+    "size": "1-10",
+    "website": "https://vividads.example.com"
+  },
+  {
+    "id": 20,
+    "name": "FarmTech Innovations",
+    "location": "Patna, India",
+    "industry": "Agriculture",
+    "size": "11-50",
+    "website": "https://farmtech.example.com"
+  },
+  {
+    "id": 21,
+    "name": "CyberSecure Solutions",
+    "location": "Bengaluru, India",
+    "industry": "Information Technology",
+    "size": "201-500",
+    "website": "https://cybersecure.example.com"
+  },
+  {
+    "id": 22,
+    "name": "GreenEnergy Corp",
+    "location": "Hyderabad, India",
+    "industry": "Energy",
+    "size": "501-1000",
+    "website": "https://greenenergy.example.com"
+  },
+  {
+    "id": 23,
+    "name": "Wellness Clinic Network",
+    "location": "Mumbai, India",
+    "industry": "Healthcare",
+    "size": "51-200",
+    "website": "https://wellnessclinic.example.com"
+  },
+  {
+    "id": 24,
+    "name": "CapitalGrowth Investments",
+    "location": "Delhi, India",
+    "industry": "Finance",
+    "size": "11-50",
+    "website": "https://capitalgrowth.example.com"
+  },
+  {
+    "id": 25,
+    "name": "CloudSync Technologies",
+    "location": "Pune, India",
+    "industry": "Information Technology",
+    "size": "51-200",
+    "website": "https://cloudsync.example.com"
+  },
+  {
+    "id": 26,
+    "name": "SkillForge Institute",
+    "location": "Chennai, India",
+    "industry": "Education",
+    "size": "201-500",
+    "website": "https://skillforge.example.com"
+  },
+  {
+    "id": 27,
+    "name": "MetroHomes Realty",
+    "location": "Kolkata, India",
+    "industry": "Real Estate",
+    "size": "51-200",
+    "website": "https://metrohomes.example.com"
+  },
+  {
+    "id": 28,
+    "name": "GlobalTrade Logistics",
+    "location": "Bengaluru, India",
+    "industry": "Logistics",
+    "size": "201-500",
+    "website": "https://globaltrade.example.com"
+  },
+  {
+    "id": 29,
+    "name": "BrandBoost Marketing",
+    "location": "Hyderabad, India",
+    "industry": "Marketing",
+    "size": "11-50",
+    "website": "https://brandboost.example.com"
+  },
+  {
+    "id": 30,
+    "name": "AgroFuture Farms",
+    "location": "Coimbatore, India",
+    "industry": "Agriculture",
+    "size": "51-200",
+    "website": "https://agrofutur.example.com"
+  }
+]
